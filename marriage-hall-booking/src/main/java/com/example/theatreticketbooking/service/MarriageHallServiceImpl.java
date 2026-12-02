@@ -56,6 +56,7 @@ public class MarriageHallServiceImpl implements MarriageHallService {
 
     @Override
     public void cancelBooking(Integer id) {
+
         MarriageHallBooking booking = findBooking(id);
         booking.setBookingStatus("CANCELLED");
         repository.save(booking);
