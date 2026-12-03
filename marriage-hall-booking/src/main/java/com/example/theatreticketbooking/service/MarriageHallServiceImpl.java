@@ -61,6 +61,17 @@ public class MarriageHallServiceImpl implements MarriageHallService {
         booking.setBookingStatus("CANCELLED");
         repository.save(booking);
     }
+    @Override
+    public void deleteCancelledBooking(Integer id) {
+        MarriageHallBooking booking = findBooking(id);
+
+        if (!"CANCELLED".equalsIgnoreCase(booking.getBookingStatus())) {
+            throw new BookingConflictException(
+                    "Only cancelled bookings can be permanently deleted");
+        }
+
+        repository.delete(booking);
+    }
 
     @Override
     @Transactional(readOnly = true)

@@ -45,6 +45,11 @@ public class MarriageHallController {
         service.cancelBooking(id);
         return ResponseEntity.noContent().build();
     }
+    @DeleteMapping("/{id}/permanent")
+    public ResponseEntity<Void> deleteCancelledBooking(@PathVariable Integer id) {
+        service.deleteCancelledBooking(id);
+        return ResponseEntity.noContent().build();
+    }
 
     @GetMapping("/reports/dates")
     public List<HallBookingDTO> reportByDates(
