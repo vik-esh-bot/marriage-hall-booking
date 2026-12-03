@@ -12,12 +12,9 @@ A full-stack application for managing marriage hall reservations. The Spring Boo
 - Prevent two confirmed bookings for the same hall on the same date
 - View booking totals and confirmed rent value
 - 
-### Live deployment
+## Live Deployment
 
-- **Application:** https://YOUR-RAILWAY-DOMAIN.up.railway.app/
-- **Bookings API:** https://YOUR-RAILWAY-DOMAIN.up.railway.app/api/v1/hall-bookings
-
-marriage-hall-booking-production-f632d533.up.railway.app
+https://marriage-hall-booking-production-f632d533.up.railway.app/
 
 ## Screenshots
 
