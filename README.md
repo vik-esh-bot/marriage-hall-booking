@@ -40,7 +40,7 @@ https://marriage-hall-booking-production-f632d533.up.railway.app/
 - Spring Boot 3.5.7
 - Spring Web, Spring Data JPA, and Bean Validation
 - MySQL
-- HTML, Bootstrap 5, and vanilla JavaScript
+- HTML, css and vanilla JavaScript
 
 ## Requirements
 
